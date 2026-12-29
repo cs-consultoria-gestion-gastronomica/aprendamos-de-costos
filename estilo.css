@@ -64,6 +64,13 @@ input{width:100%;margin-top:4px;padding:8px;border:1px solid #a8beb0;border-radi
 .text-link{display:inline-block;margin-top:16px;text-underline-offset:4px}
 .upcoming li{padding:8px 0;border-bottom:1px solid var(--line)}
 .upcoming li:last-child{border:0}
+.section-lead{color:var(--muted);max-width:60ch;margin-top:8px}
+.video-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;margin-top:27px}
+.video-card{background:#fff;border:1px solid var(--line);border-radius:15px;overflow:hidden;display:flex;flex-direction:column}
+.video-copy{padding:18px 20px 22px}
+.video-card h3{font-size:1.3rem;margin:8px 0 10px}
+.video-card p:not(.tag):not(.eyebrow){color:var(--muted);margin-bottom:0}
+.video-frame video{width:100%;height:auto;display:block;background:#000;aspect-ratio:16/9}
 .contact{background:#e5efe7;margin-top:clamp(48px,7vw,90px);padding-block:42px}
 .contact h2{margin-bottom:10px}
 .contact .button{background:var(--deep);color:white;flex-shrink:0}
